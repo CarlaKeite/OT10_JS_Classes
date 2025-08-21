@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Classes em JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Exercícios com Classes</h1>
+
+  <section>
+    <h2>1️⃣ Classe Animal</h2>
+    <input type="text" id="animalNome" placeholder="Nome do Animal">
+    <input type="text" id="animalSom" placeholder="Som do Animal">
+    <br>
+    <button onclick="criarAnimal()">Criar Animal</button>
+  </section>
+
+  <section>
+    <h2>2️⃣ Classe Veículo</h2>
+    <input type="text" id="veiculoMarca" placeholder="Marca">
+    <input type="text" id="veiculoModelo" placeholder="Modelo">
+    <input type="number" id="veiculoVelocidade" placeholder="Velocidade Máxima (km/h)">
+    <br>
+    <button onclick="criarVeiculo()">Criar Veículo</button>
+  </section>
+
+  <section>
+    <h2>3️⃣ Classe Estudante com Notas</h2>
+    <input type="text" id="estudanteNome" placeholder="Nome do Estudante">
+    <input type="text" id="estudanteNotas" placeholder="Notas separadas por vírgula (ex: 8,9,10)">
+    <br>
+    <button onclick="criarEstudante()">Calcular Média</button>
+  </section>
+
+  <section>
+    <h2>4️⃣ Conversão de Temperatura (Método Estático)</h2>
+    <input type="number" id="temperatura" placeholder="Temperatura em °C">
+    <br>
+    <button onclick="converterTemperatura()">Converter para °F</button>
+  </section>
+
+  <section>
+    <h2>5️⃣ Jogo da Adivinhação (Método Estático)</h2>
+    <input type="number" id="palpiteNumero" placeholder="Número de 1 a 10">
+    <br>
+    <button onclick="jogar()">Tentar a Sorte</button>
+  </section>
+
+  <section>
+    <h2>6️⃣ Conta Bancária com Saque</h2>
+    <input type="text" id="contaTitular" placeholder="Titular da Conta">
+    <input type="number" id="contaSaldo" placeholder="Saldo Inicial">
+    <br>
+    <button onclick="criarConta()">Criar Conta</button>
+    <br><br>
+    <input type="number" id="contaSaque" placeholder="Valor do Saque">
+    <br>
+    <button onclick="sacarConta()">Sacar</button>
+  </section>
+
+  <div id="saida"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
